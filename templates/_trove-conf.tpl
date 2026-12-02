@@ -77,6 +77,11 @@ device_path = /dev/vdb
 ignore_users = os_admin, root
 ignore_dbs = mysql, information_schema, performance_schema, sys
 
+[mariadb]
+# Trove's default also lists the Galera ports (4444, 4567, 4568), which would be
+# opened to every allowed CIDR. Clusters are admin only, so only expose 3306.
+tcp_ports = 3306
+
 [oslo_middleware]
 enable_proxy_headers_parsing = true
 
