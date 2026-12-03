@@ -2,8 +2,8 @@ apiVersion: v2
 name: trove
 description: A Helm chart for openstack trove
 type: application
-version: 2.3.7
-appVersion: 25.0.0-41-g253f294c-12-34
+version: 2.3.8
+appVersion: 25.0.0-42-g22bc9380-12-35
 sources:
 - https://github.com/NeCTAR-RC/trove-helm.git
 dependencies:
