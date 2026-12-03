@@ -58,6 +58,9 @@ dns_time_out=600
 
 # Nectar settings
 ensure_az=True
+# Cinder runs with az_as_volume_type, so a volume with no explicit type reports
+# its AZ default type. Stop Trove copying that type to a replica's volume.
+az_as_volume_type={{ .Values.conf.az_as_volume_type }}
 {{- if .Values.conf.az_role_mapping }}
 az_role_mapping={{ join "," .Values.conf.az_role_mapping }}
 {{- end }}

@@ -21,6 +21,7 @@ conf:
     domain_name:
     domain_id:
   az_role_mapping: []
+  az_as_volume_type: true
   oslo_messaging_rabbit:
     amqp_durable_queues: true
     rabbit_quorum_queue: false
